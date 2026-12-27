@@ -2,7 +2,7 @@
   "owner": "mousammohan",
   "repo": "leetcode-solutions",
   "updated": "2026-12-27",
-  "note": "Solutions written and tested locally. Not submitted to or claimed accepted on LeetCode. Streak is counted only from dates in this data file.",
+  "note": "All 10 listed Python solutions were Run-tested then Submitted and Accepted on LeetCode on 2026-12-27 under username mousammohan. Profile total 19/4156 Solved (Easy 15/983, Medium 3/2168, Hard 1/1005) includes earlier solved problems beyond this repo.",
   "problems": [
     {
       "num": 1,
@@ -15,7 +15,9 @@
       "file": "solutions/two_sum.py",
       "slug": "two-sum",
       "time": "O(n)",
-      "date": "2026-12-27"
+      "date": "2026-12-27",
+      "status": "Accepted",
+      "accepted_date": "2026-12-27"
     },
     {
       "num": 20,
@@ -28,7 +30,9 @@
       "file": "solutions/valid_parentheses.py",
       "slug": "valid-parentheses",
       "time": "O(n)",
-      "date": "2026-12-27"
+      "date": "2026-12-27",
+      "status": "Accepted",
+      "accepted_date": "2026-12-27"
     },
     {
       "num": 21,
@@ -41,7 +45,9 @@
       "file": "solutions/merge_two_sorted_lists.py",
       "slug": "merge-two-sorted-lists",
       "time": "O(n+m)",
-      "date": "2026-12-27"
+      "date": "2026-12-27",
+      "status": "Accepted",
+      "accepted_date": "2026-12-27"
     },
     {
       "num": 121,
@@ -54,7 +60,9 @@
       "file": "solutions/best_time_to_buy_and_sell_stock.py",
       "slug": "best-time-to-buy-and-sell-stock",
       "time": "O(n)",
-      "date": "2026-12-27"
+      "date": "2026-12-27",
+      "status": "Accepted",
+      "accepted_date": "2026-12-27"
     },
     {
       "num": 125,
@@ -67,7 +75,9 @@
       "file": "solutions/valid_palindrome.py",
       "slug": "valid-palindrome",
       "time": "O(n)",
-      "date": "2026-12-27"
+      "date": "2026-12-27",
+      "status": "Accepted",
+      "accepted_date": "2026-12-27"
     },
     {
       "num": 226,
@@ -81,7 +91,9 @@
       "file": "solutions/invert_binary_tree.py",
       "slug": "invert-binary-tree",
       "time": "O(n)",
-      "date": "2026-12-27"
+      "date": "2026-12-27",
+      "status": "Accepted",
+      "accepted_date": "2026-12-27"
     },
     {
       "num": 704,
@@ -94,7 +106,9 @@
       "file": "solutions/binary_search.py",
       "slug": "binary-search",
       "time": "O(log n)",
-      "date": "2026-12-27"
+      "date": "2026-12-27",
+      "status": "Accepted",
+      "accepted_date": "2026-12-27"
     },
     {
       "num": 733,
@@ -109,7 +123,9 @@
       "file": "solutions/flood_fill.py",
       "slug": "flood-fill",
       "time": "O(n*m)",
-      "date": "2026-12-27"
+      "date": "2026-12-27",
+      "status": "Accepted",
+      "accepted_date": "2026-12-27"
     },
     {
       "num": 235,
@@ -123,7 +139,9 @@
       "file": "solutions/lowest_common_ancestor_bst.py",
       "slug": "lowest-common-ancestor-of-a-binary-search-tree",
       "time": "O(h)",
-      "date": "2026-12-27"
+      "date": "2026-12-27",
+      "status": "Accepted",
+      "accepted_date": "2026-12-27"
     },
     {
       "num": 110,
@@ -136,7 +154,37 @@
       "file": "solutions/balanced_binary_tree.py",
       "slug": "balanced-binary-tree",
       "time": "O(n)",
-      "date": "2026-12-27"
+      "date": "2026-12-27",
+      "status": "Accepted",
+      "accepted_date": "2026-12-27"
     }
-  ]
+  ],
+  "leetcode_username": "mousammohan",
+  "profile_url": "https://leetcode.com/u/mousammohan/",
+  "verified": "2026-12-27",
+  "profile": {
+    "solved": 19,
+    "total": 4156,
+    "easy": {
+      "solved": 15,
+      "total": 983
+    },
+    "medium": {
+      "solved": 3,
+      "total": 2168
+    },
+    "hard": {
+      "solved": 1,
+      "total": 1005
+    },
+    "note": "Profile total 19 includes earlier solved problems beyond the 10 in this repo."
+  },
+  "contest": {
+    "name": "Weekly Contest 535",
+    "registered": true,
+    "date": "2027-01-03",
+    "time_ist": "8:00 AM IST"
+  },
+  "daily_rule": "Exactly 3 problems per day, Python only, test before submit, one Daily Challenge plus check-in for LeetCoins toward 7200.",
+  "sync": "LeetHub v2 could not install in the cloud browser (Chrome Web Store switch-to-Chrome/stuck processing); GitHub push is the sync."
 }

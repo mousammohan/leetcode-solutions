@@ -6,7 +6,7 @@
 <title>LeetCode Dashboard — mousammohan</title>
 <meta name="description" content="LeetCode solutions dashboard: solved count, difficulty, topics and recent solutions.">
 <meta property="og:title" content="LeetCode Dashboard — mousammohan">
-<meta property="og:description" content="10 solutions, topics, difficulty split and recent code.">
+<meta property="og:description" content="19 solved on LeetCode, 10 Accepted solutions in repo, topics and recent code.">
 <style>
 :root{--bg:#0b0e14;--card:#141926;--line:#232b3d;--text:#eef1f6;--muted:#9aa6bb;--accent:#ffa116;--easy:#00b8a3;--med:#ffc01e;--hard:#ff375f}
 *{box-sizing:border-box}html,body{overflow-x:clip;max-width:100%}
@@ -43,21 +43,29 @@ footer{color:var(--muted);font-size:13px;margin-top:28px}
 <body>
 <div class="wrap">
 <header>
-<div><h1>LeetCode <span>Dashboard</span></h1><div class="sub">mousammohan · solutions in this repo, counted from <code>data.json</code></div></div>
+<div><h1>LeetCode <span>Dashboard</span></h1><div class="sub"><a href="https://leetcode.com/u/mousammohan/">mousammohan on LeetCode</a> · verified 27 Dec 2026</div></div>
 <a class="repo" href="https://github.com/mousammohan/leetcode-solutions">GitHub repo →</a>
 </header>
 
 <div class="grid">
-<div class="card"><div class="label">Solved in repo</div><div class="big" id="total">–</div><div class="sub">problems with code + local tests</div></div>
-<div class="card"><div class="label">Easy</div><div class="big" id="easy" style="color:var(--easy)">–</div></div>
-<div class="card"><div class="label">Medium</div><div class="big" id="medium" style="color:var(--med)">–</div></div>
-<div class="card"><div class="label">Hard</div><div class="big" id="hard" style="color:var(--hard)">–</div></div>
+<div class="card"><div class="label">LeetCode Solved</div><div class="big" id="total">19</div><div class="sub">19/4156 · includes earlier solved beyond repo 10</div></div>
+<div class="card"><div class="label">Easy</div><div class="big" id="easy" style="color:var(--easy)">15</div><div class="sub">15/983</div></div>
+<div class="card"><div class="label">Medium</div><div class="big" id="medium" style="color:var(--med)">3</div><div class="sub">3/2168</div></div>
+<div class="card"><div class="label">Hard</div><div class="big" id="hard" style="color:var(--hard)">1</div><div class="sub">1/1005</div></div>
 </div>
 
 <section class="card">
-<div class="label">Difficulty split</div>
+<div class="label">Repo difficulty split — 10 Accepted solutions</div>
 <div class="bar" id="bar"></div>
 <div class="legend" id="legend"></div>
+</section>
+
+<section>
+<h2>Status</h2>
+<div class="note">All 10 listed Python solutions were Run-tested, then Submitted and <b>Accepted</b> on LeetCode on 27 Dec 2026. Profile total <b>19/4156 Solved</b> includes earlier solved problems beyond this repo.<br><br>
+Weekly Contest 535: <b>registered</b>, Sunday 3 Jan 2027, 8:00 AM IST.<br>
+Daily rule: exactly 3/day, Python only, test before submit, one Daily Challenge + check-in for LeetCoins toward 7200.<br>
+Sync: LeetHub v2 could not install in the cloud browser (Chrome Web Store switch-to-Chrome/stuck processing), so GitHub push is the sync.</div>
 </section>
 
 <section>
@@ -78,25 +86,24 @@ footer{color:var(--muted);font-size:13px;margin-top:28px}
 </section>
 
 <section><div class="note" id="honest"></div></section>
-<footer>Dashboard data lives in data.json. Add a problem there when a new solution lands, or connect LeetHub v2 later for accepted-submission sync.</footer>
+<footer>Dashboard data lives in data.json. GitHub push syncs Accepted solutions to this repo.</footer>
 </div>
 <script>
 const $=id=>document.getElementById(id);
 fetch('data.json').then(r=>r.json()).then(d=>{
  const p=d.problems, count=k=>p.filter(x=>x.diff===k).length;
- $('total').textContent=p.length; $('easy').textContent=count('Easy');
- $('medium').textContent=count('Medium'); $('hard').textContent=count('Hard');
+ if(d.profile){$('total').textContent=d.profile.solved;$('easy').textContent=d.profile.easy.solved;$('medium').textContent=d.profile.medium.solved;$('hard').textContent=d.profile.hard.solved;}
  const cols={Easy:'#00b8a3',Medium:'#ffc01e',Hard:'#ff375f'};
  $('bar').innerHTML=['Easy','Medium','Hard'].map(k=>`<i style="background:${cols[k]};width:${p.length?count(k)/p.length*100:0}%"></i>`).join('');
  $('legend').innerHTML=['Easy','Medium','Hard'].map(k=>`<span><span class="dot" style="background:${cols[k]}"></span>${k} ${count(k)}</span>`).join('');
  const topics={}; p.forEach(x=>x.topics.forEach(t=>topics[t]=(topics[t]||0)+1));
  $('topics').innerHTML=Object.entries(topics).sort((a,b)=>b[1]-a[1]).map(([t,n])=>`<span class="chip">${t} <b>${n}</b></span>`).join('');
  const days=[...new Set(p.map(x=>x.date))].sort();
- $('streak').textContent=`${days.length} day${days.length===1?'':'s'} with solutions in this repo (latest ${days[days.length-1]||'—'}). Real LeetCode streak is not tracked here yet — it starts counting honestly once daily dates / LeetHub sync are added. No fake streak.`;
+ $('streak').textContent=`${days.length} day${days.length===1?'':'s'} with Accepted solutions in this repo (latest ${days[days.length-1]||'—'}). Daily rule: exactly 3/day, one Daily Challenge + check-in.`;
  $('honest').textContent=d.note;
  const render=q=>{
   $('rows').innerHTML=p.filter(x=>!q||(x.name+' '+x.topics.join(' ')).toLowerCase().includes(q))
-   .slice().reverse().map(x=>`<tr><td>${x.num}</td><td><a href="https://leetcode.com/problems/${x.slug}/">${x.name}</a><div class="sub">${x.date} · ${x.time}</div></td><td><span class="pill ${x.diff}">${x.diff}</span></td><td>${x.topics.join(', ')}</td><td><a href="${x.file}">Python →</a></td></tr>`).join('')
+   .slice().reverse().map(x=>`<tr><td>${x.num}</td><td><a href="https://leetcode.com/problems/${x.slug}/">${x.name}</a><div class="sub">${x.date} · ${x.time} · ${x.status||''}</div></td><td><span class="pill ${x.diff}">${x.diff}</span></td><td>${x.topics.join(', ')}</td><td><a href="${x.file}">Python →</a></td></tr>`).join('')
    || '<tr><td colspan="5">No matching problem.</td></tr>';
  };
  render(''); $('search').addEventListener('input',e=>render(e.target.value.trim().toLowerCase()));
