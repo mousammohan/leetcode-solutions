@@ -40,3 +40,21 @@ python3 tests/run_tests.py
 ```
 
 Local tests run before every LeetCode submission.
+
+## Features & tech stack
+- Python solutions with approach and time/space complexity in every file
+- Local test runner (`tests/run_tests.py`) — tests run before every submission
+- Live dashboard with solved counts, topics and recent solutions
+- Tech stack: Python, HTML/CSS/JavaScript dashboard, GitHub Pages
+
+## Installation / setup
+```bash
+git clone https://github.com/mousammohan/leetcode-solutions.git
+cd leetcode-solutions
+python3 tests/run_tests.py
+```
+Open `index.html` locally for the dashboard, or use the live demo below.
+
+## Live demo
+Dashboard: [https://mousammohan.github.io/leetcode-solutions/](https://mousammohan.github.io/leetcode-solutions/)
+LeetCode profile: [https://leetcode.com/u/mousammohan/](https://leetcode.com/u/mousammohan/)
