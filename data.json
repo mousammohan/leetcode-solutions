@@ -1,0 +1,142 @@
+{
+  "owner": "mousammohan",
+  "repo": "leetcode-solutions",
+  "updated": "2026-12-27",
+  "note": "Solutions written and tested locally. Not submitted to or claimed accepted on LeetCode. Streak is counted only from dates in this data file.",
+  "problems": [
+    {
+      "num": 1,
+      "name": "Two Sum",
+      "diff": "Easy",
+      "topics": [
+        "Array",
+        "Hash Table"
+      ],
+      "file": "solutions/two_sum.py",
+      "slug": "two-sum",
+      "time": "O(n)",
+      "date": "2026-12-27"
+    },
+    {
+      "num": 20,
+      "name": "Valid Parentheses",
+      "diff": "Easy",
+      "topics": [
+        "String",
+        "Stack"
+      ],
+      "file": "solutions/valid_parentheses.py",
+      "slug": "valid-parentheses",
+      "time": "O(n)",
+      "date": "2026-12-27"
+    },
+    {
+      "num": 21,
+      "name": "Merge Two Sorted Lists",
+      "diff": "Easy",
+      "topics": [
+        "Linked List",
+        "Recursion"
+      ],
+      "file": "solutions/merge_two_sorted_lists.py",
+      "slug": "merge-two-sorted-lists",
+      "time": "O(n+m)",
+      "date": "2026-12-27"
+    },
+    {
+      "num": 121,
+      "name": "Best Time to Buy and Sell Stock",
+      "diff": "Easy",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "file": "solutions/best_time_to_buy_and_sell_stock.py",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "time": "O(n)",
+      "date": "2026-12-27"
+    },
+    {
+      "num": 125,
+      "name": "Valid Palindrome",
+      "diff": "Easy",
+      "topics": [
+        "String",
+        "Two Pointers"
+      ],
+      "file": "solutions/valid_palindrome.py",
+      "slug": "valid-palindrome",
+      "time": "O(n)",
+      "date": "2026-12-27"
+    },
+    {
+      "num": 226,
+      "name": "Invert Binary Tree",
+      "diff": "Easy",
+      "topics": [
+        "Tree",
+        "DFS",
+        "BFS"
+      ],
+      "file": "solutions/invert_binary_tree.py",
+      "slug": "invert-binary-tree",
+      "time": "O(n)",
+      "date": "2026-12-27"
+    },
+    {
+      "num": 704,
+      "name": "Binary Search",
+      "diff": "Easy",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "file": "solutions/binary_search.py",
+      "slug": "binary-search",
+      "time": "O(log n)",
+      "date": "2026-12-27"
+    },
+    {
+      "num": 733,
+      "name": "Flood Fill",
+      "diff": "Easy",
+      "topics": [
+        "Array",
+        "DFS",
+        "BFS",
+        "Matrix"
+      ],
+      "file": "solutions/flood_fill.py",
+      "slug": "flood-fill",
+      "time": "O(n*m)",
+      "date": "2026-12-27"
+    },
+    {
+      "num": 235,
+      "name": "Lowest Common Ancestor of a BST",
+      "diff": "Medium",
+      "topics": [
+        "Tree",
+        "DFS",
+        "Binary Search Tree"
+      ],
+      "file": "solutions/lowest_common_ancestor_bst.py",
+      "slug": "lowest-common-ancestor-of-a-binary-search-tree",
+      "time": "O(h)",
+      "date": "2026-12-27"
+    },
+    {
+      "num": 110,
+      "name": "Balanced Binary Tree",
+      "diff": "Easy",
+      "topics": [
+        "Tree",
+        "DFS"
+      ],
+      "file": "solutions/balanced_binary_tree.py",
+      "slug": "balanced-binary-tree",
+      "time": "O(n)",
+      "date": "2026-12-27"
+    }
+  ]
+}

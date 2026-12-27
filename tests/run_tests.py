@@ -1,0 +1,104 @@
+"""Local tests based on each problem's published examples.
+
+Run: python3 tests/run_tests.py
+These are local checks only; no LeetCode submission is claimed.
+"""
+import pathlib
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+
+from solutions.two_sum import two_sum
+from solutions.valid_parentheses import is_valid
+from solutions.merge_two_sorted_lists import ListNode, merge_two_lists
+from solutions.best_time_to_buy_and_sell_stock import max_profit
+from solutions.valid_palindrome import is_palindrome
+from solutions.tree_node import TreeNode
+from solutions.invert_binary_tree import invert_tree
+from solutions.binary_search import search
+from solutions.flood_fill import flood_fill
+from solutions.lowest_common_ancestor_bst import lowest_common_ancestor
+from solutions.balanced_binary_tree import is_balanced
+
+
+def to_list(vals):
+    dummy = ListNode()
+    tail = dummy
+    for v in vals:
+        tail.next = ListNode(v)
+        tail = tail.next
+    return dummy.next
+
+
+def from_list(node):
+    out = []
+    while node:
+        out.append(node.val)
+        node = node.next
+    return out
+
+
+def level_order(root):
+    if root is None:
+        return []
+    out, queue = [], [root]
+    while queue:
+        node = queue.pop(0)
+        if node is None:
+            out.append(None)
+        else:
+            out.append(node.val)
+            queue.extend([node.left, node.right])
+    while out and out[-1] is None:
+        out.pop()
+    return out
+
+
+def run():
+    # Two Sum
+    assert two_sum([2, 7, 11, 15], 9) == [0, 1]
+    assert two_sum([3, 2, 4], 6) == [1, 2]
+    assert two_sum([3, 3], 6) == [0, 1]
+    # Valid Parentheses
+    assert is_valid("()") is True
+    assert is_valid("()[]{}") is True
+    assert is_valid("(]") is False
+    assert is_valid("([)]") is False
+    # Merge Two Sorted Lists
+    assert from_list(merge_two_lists(to_list([1, 2, 4]), to_list([1, 3, 4]))) == [1, 1, 2, 3, 4, 4]
+    assert from_list(merge_two_lists(None, None)) == []
+    assert from_list(merge_two_lists(None, to_list([0]))) == [0]
+    # Best Time to Buy and Sell Stock
+    assert max_profit([7, 1, 5, 3, 6, 4]) == 5
+    assert max_profit([7, 6, 4, 3, 1]) == 0
+    # Valid Palindrome
+    assert is_palindrome("A man, a plan, a canal: Panama") is True
+    assert is_palindrome("race a car") is False
+    assert is_palindrome(" ") is True
+    # Invert Binary Tree: [4,2,7,1,3,6,9] -> [4,7,2,9,6,3,1]
+    tree = TreeNode(4, TreeNode(2, TreeNode(1), TreeNode(3)),
+                    TreeNode(7, TreeNode(6), TreeNode(9)))
+    assert level_order(invert_tree(tree)) == [4, 7, 2, 9, 6, 3, 1]
+    assert invert_tree(None) is None
+    # Binary Search
+    assert search([-1, 0, 3, 5, 9, 12], 9) == 4
+    assert search([-1, 0, 3, 5, 9, 12], 2) == -1
+    # Flood Fill
+    assert flood_fill([[1, 1, 1], [1, 1, 0], [1, 0, 1]], 1, 1, 2) == [[2, 2, 2], [2, 2, 0], [2, 0, 1]]
+    assert flood_fill([[0, 0, 0], [0, 0, 0]], 0, 0, 0) == [[0, 0, 0], [0, 0, 0]]
+    # Lowest Common Ancestor of a BST
+    bst = TreeNode(6, TreeNode(2, TreeNode(0), TreeNode(4, TreeNode(3), TreeNode(5))),
+                   TreeNode(8, TreeNode(7), TreeNode(9)))
+    assert lowest_common_ancestor(bst, TreeNode(2), TreeNode(8)).val == 6
+    assert lowest_common_ancestor(bst, TreeNode(2), TreeNode(4)).val == 2
+    # Balanced Binary Tree
+    balanced = TreeNode(3, TreeNode(9), TreeNode(20, TreeNode(15), TreeNode(7)))
+    assert is_balanced(balanced) is True
+    unbalanced = TreeNode(1, TreeNode(2, TreeNode(3, TreeNode(4), TreeNode(4)), TreeNode(3)), TreeNode(2))
+    assert is_balanced(unbalanced) is False
+    assert is_balanced(None) is True
+    print("All local tests passed (10 problems).")
+
+
+if __name__ == "__main__":
+    run()
