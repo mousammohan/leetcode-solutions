@@ -185,6 +185,5 @@
     "date": "2027-01-03",
     "time_ist": "8:00 AM IST"
   },
-  "daily_rule": "Exactly 3 problems per day, Python only, test before submit, one Daily Challenge plus check-in for LeetCoins toward 7200.",
-  "sync": "LeetHub v2 could not install in the cloud browser (Chrome Web Store switch-to-Chrome/stuck processing); GitHub push is the sync."
+  "sync": "GitHub push syncs Accepted solutions to this repo."
 }

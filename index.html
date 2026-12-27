@@ -64,8 +64,7 @@ footer{color:var(--muted);font-size:13px;margin-top:28px}
 <h2>Status</h2>
 <div class="note">All 10 listed Python solutions were Run-tested, then Submitted and <b>Accepted</b> on LeetCode on 27 Dec 2026. Profile total <b>19/4156 Solved</b> includes earlier solved problems beyond this repo.<br><br>
 Weekly Contest 535: <b>registered</b>, Sunday 3 Jan 2027, 8:00 AM IST.<br>
-Daily rule: exactly 3/day, Python only, test before submit, one Daily Challenge + check-in for LeetCoins toward 7200.<br>
-Sync: LeetHub v2 could not install in the cloud browser (Chrome Web Store switch-to-Chrome/stuck processing), so GitHub push is the sync.</div>
+Python solutions, tested before submitting.</div>
 </section>
 
 <section>
@@ -99,7 +98,7 @@ fetch('data.json').then(r=>r.json()).then(d=>{
  const topics={}; p.forEach(x=>x.topics.forEach(t=>topics[t]=(topics[t]||0)+1));
  $('topics').innerHTML=Object.entries(topics).sort((a,b)=>b[1]-a[1]).map(([t,n])=>`<span class="chip">${t} <b>${n}</b></span>`).join('');
  const days=[...new Set(p.map(x=>x.date))].sort();
- $('streak').textContent=`${days.length} day${days.length===1?'':'s'} with Accepted solutions in this repo (latest ${days[days.length-1]||'—'}). Daily rule: exactly 3/day, one Daily Challenge + check-in.`;
+ $('streak').textContent=`${days.length} day${days.length===1?'':'s'} with Accepted solutions in this repo (latest ${days[days.length-1]||'—'}).`;
  $('honest').textContent=d.note;
  const render=q=>{
   $('rows').innerHTML=p.filter(x=>!q||(x.name+' '+x.topics.join(' ')).toLowerCase().includes(q))

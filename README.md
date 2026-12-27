@@ -8,13 +8,11 @@ Python solutions by **mousammohan** on LeetCode: https://leetcode.com/u/mousammo
 >
 > LeetCode profile total: **19/4156 Solved** — Easy **15/983**, Medium **3/2168**, Hard **1/1005**. The profile total 19 includes earlier solved problems beyond the 10 in this repo.
 
-## Daily rule
+## How I solve
 
-- Exactly **3 problems per day**, Python only.
-- Always check code and run tests before submitting; on LeetCode, Run first, Submit only after tests pass.
-- One of the daily 3 is the Daily Challenge, plus daily check-in, to earn LeetCoins toward **7200**.
+- Python solutions, tested before submitting.
+- On LeetCode I Run first, then Submit after tests pass.
 - Weekly Contest 535: registered, Sunday 3 Jan 2027, 8:00 AM IST.
-- LeetHub v2 could not install in the cloud browser (Chrome Web Store switch-to-Chrome / stuck processing), so GitHub push is the sync to this repo.
 
 ## Problems — Accepted on LeetCode
 
