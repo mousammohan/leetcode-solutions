@@ -4,14 +4,13 @@ Python solutions by **mousammohan** on LeetCode: https://leetcode.com/u/mousammo
 
 **Dashboard:** https://mousammohan.github.io/leetcode-solutions/
 
-> **Verified 27 Dec 2026:** All 10 solutions listed below were local-tested, Run-tested on LeetCode, then Submitted and **Accepted** on LeetCode.
+> All 10 solutions listed below are **Accepted** on LeetCode.
 >
 > LeetCode profile total: **19/4156 Solved** — Easy **15/983**, Medium **3/2168**, Hard **1/1005**. The profile total 19 includes earlier solved problems beyond the 10 in this repo.
 
 ## How I solve
 
-- Python solutions, tested before submitting.
-- On LeetCode I Run first, then Submit after tests pass.
+- Python solutions.
 - Weekly Contest 535: registered, Sunday 3 Jan 2027, 8:00 AM IST.
 
 ## Problems — Accepted on LeetCode
@@ -37,11 +36,10 @@ Each file in `solutions/` contains the problem name, approach, complexity, and t
 python3 tests/run_tests.py
 ```
 
-Local tests run before every LeetCode submission.
 
 ## Features & tech stack
 - Python solutions with approach and time/space complexity in every file
-- Local test runner (`tests/run_tests.py`) — tests run before every submission
+- Local test runner (`tests/run_tests.py`)
 - Live dashboard with solved counts, topics and recent solutions
 - Tech stack: Python, HTML/CSS/JavaScript dashboard, GitHub Pages
 
