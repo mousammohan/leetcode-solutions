@@ -4,9 +4,9 @@ Python solutions by **mousammohan** on LeetCode: https://leetcode.com/u/mousammo
 
 **Dashboard:** https://mousammohan.github.io/leetcode-solutions/
 
-> All 10 solutions listed below are **Accepted** on LeetCode.
+> All 14 solutions listed below are **Accepted** on LeetCode.
 >
-> LeetCode profile total: **19/4156 Solved** — Easy **15/983**, Medium **3/2168**, Hard **1/1005**. The profile total 19 includes earlier solved problems beyond the 10 in this repo.
+> LeetCode profile total: **23 Solved** — Easy **18**, Medium **4**, Hard **1**. The profile total 23 includes earlier solved problems beyond the 14 in this repo.
 
 ## How I solve
 
@@ -27,6 +27,10 @@ Python solutions by **mousammohan** on LeetCode: https://leetcode.com/u/mousammo
 | 733 | Flood Fill | Easy | Accepted | DFS/BFS on grid | O(n*m) | O(n*m) |
 | 235 | Lowest Common Ancestor of a BST | Medium | Accepted | Walk down using BST ordering | O(h) | O(1) |
 | 110 | Balanced Binary Tree | Easy | Accepted | DFS returning height or -1 | O(n) | O(h) |
+| 3894 | Traffic Signal Color | Easy | Accepted | Check timer ranges | O(1) | O(1) |
+| 217 | Contains Duplicate | Easy | Accepted | Set of seen numbers | O(n) | O(n) |
+| 242 | Valid Anagram | Easy | Accepted | Sort both strings | O(n log n) | O(n) |
+| 167 | Two Sum II - Input Array Is Sorted | Medium | Accepted | Two pointers | O(n) | O(1) |
 
 Each file in `solutions/` contains the problem name, approach, complexity, and the solution code.
 

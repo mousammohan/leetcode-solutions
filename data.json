@@ -1,8 +1,8 @@
 {
   "owner": "mousammohan",
   "repo": "leetcode-solutions",
-  "updated": "2026-12-27",
-  "note": "All 10 listed Python solutions were Run-tested then Submitted and Accepted on LeetCode on 2026-12-27 under username mousammohan. Profile total 19/4156 Solved (Easy 15/983, Medium 3/2168, Hard 1/1005) includes earlier solved problems beyond this repo.",
+  "updated": "2026-12-28",
+  "note": "All 14 listed Python solutions were Run-tested then Submitted and Accepted on LeetCode under username mousammohan (10 on 2026-12-27, 4 on 2026-12-28). Profile total 23 Solved (Easy 18, Medium 4, Hard 1) includes earlier solved problems beyond this repo.",
   "problems": [
     {
       "num": 1,
@@ -157,27 +157,89 @@
       "date": "2026-12-27",
       "status": "Accepted",
       "accepted_date": "2026-12-27"
+    },
+    {
+      "num": 3894,
+      "name": "Traffic Signal Color",
+      "diff": "Easy",
+      "topics": [
+        "Math"
+      ],
+      "file": "solutions/traffic_signal_color.py",
+      "slug": "traffic-signal-color",
+      "time": "O(1)",
+      "date": "2026-12-28",
+      "status": "Accepted",
+      "accepted_date": "2026-12-28"
+    },
+    {
+      "num": 217,
+      "name": "Contains Duplicate",
+      "diff": "Easy",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ],
+      "file": "solutions/contains_duplicate.py",
+      "slug": "contains-duplicate",
+      "time": "O(n)",
+      "date": "2026-12-28",
+      "status": "Accepted",
+      "accepted_date": "2026-12-28"
+    },
+    {
+      "num": 242,
+      "name": "Valid Anagram",
+      "diff": "Easy",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "file": "solutions/valid_anagram.py",
+      "slug": "valid-anagram",
+      "time": "O(n log n)",
+      "date": "2026-12-28",
+      "status": "Accepted",
+      "accepted_date": "2026-12-28"
+    },
+    {
+      "num": 167,
+      "name": "Two Sum II - Input Array Is Sorted",
+      "diff": "Medium",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Binary Search"
+      ],
+      "file": "solutions/two_sum_ii.py",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "time": "O(n)",
+      "date": "2026-12-28",
+      "status": "Accepted",
+      "accepted_date": "2026-12-28"
     }
   ],
   "leetcode_username": "mousammohan",
   "profile_url": "https://leetcode.com/u/mousammohan/",
-  "verified": "2026-12-27",
+  "verified": "2026-12-28",
   "profile": {
-    "solved": 19,
+    "solved": 23,
     "total": 4156,
     "easy": {
-      "solved": 15,
+      "solved": 18,
       "total": 983
     },
     "medium": {
-      "solved": 3,
+      "solved": 4,
       "total": 2168
     },
     "hard": {
       "solved": 1,
       "total": 1005
     },
-    "note": "Profile total 19 includes earlier solved problems beyond the 10 in this repo."
+    "note": "Profile total 23 includes earlier solved problems beyond the 14 in this repo."
   },
   "contest": {
     "name": "Weekly Contest 535",

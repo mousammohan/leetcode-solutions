@@ -19,6 +19,10 @@ from solutions.binary_search import search
 from solutions.flood_fill import flood_fill
 from solutions.lowest_common_ancestor_bst import lowest_common_ancestor
 from solutions.balanced_binary_tree import is_balanced
+from solutions.contains_duplicate import contains_duplicate
+from solutions.valid_anagram import is_anagram
+from solutions.two_sum_ii import two_sum as two_sum_ii
+from solutions.traffic_signal_color import traffic_signal
 
 
 def to_list(vals):
@@ -97,7 +101,17 @@ def run():
     unbalanced = TreeNode(1, TreeNode(2, TreeNode(3, TreeNode(4), TreeNode(4)), TreeNode(3)), TreeNode(2))
     assert is_balanced(unbalanced) is False
     assert is_balanced(None) is True
-    print("All local tests passed (10 problems).")
+    assert contains_duplicate([1, 2, 3, 1]) is True
+    assert contains_duplicate([1, 2, 3, 4]) is False
+    assert is_anagram("anagram", "nagaram") is True
+    assert is_anagram("rat", "car") is False
+    assert two_sum_ii([2, 7, 11, 15], 9) == [1, 2]
+    assert two_sum_ii([2, 3, 4], 6) == [1, 3]
+    assert traffic_signal(0) == "Green"
+    assert traffic_signal(30) == "Orange"
+    assert traffic_signal(60) == "Red"
+    assert traffic_signal(91) == "Invalid"
+    print("All local tests passed (14 problems).")
 
 
 if __name__ == "__main__":
