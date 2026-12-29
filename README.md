@@ -4,9 +4,9 @@ Python solutions by **mousammohan** on LeetCode: https://leetcode.com/u/mousammo
 
 **Dashboard:** https://mousammohan.github.io/leetcode-solutions/
 
-> All 14 solutions listed below are **Accepted** on LeetCode.
+> All 19 solutions listed below are **Accepted** on LeetCode.
 >
-> LeetCode profile total: **23 Solved** — Easy **18**, Medium **4**, Hard **1**. The profile total 23 includes earlier solved problems beyond the 14 in this repo.
+> LeetCode profile total: **28 Solved** — Easy **21**, Medium **5**, Hard **2**. The profile total 28 includes earlier solved problems beyond the 19 in this repo.
 
 ## How I solve
 
@@ -31,6 +31,12 @@ Python solutions by **mousammohan** on LeetCode: https://leetcode.com/u/mousammo
 | 217 | Contains Duplicate | Easy | Accepted | Set of seen numbers | O(n) | O(n) |
 | 242 | Valid Anagram | Easy | Accepted | Sort both strings | O(n log n) | O(n) |
 | 167 | Two Sum II - Input Array Is Sorted | Medium | Accepted | Two pointers | O(n) | O(1) |
+
+| 53 | Maximum Subarray | Medium | Accepted | Kadane running sum | O(n) | O(1) |
+| 344 | Reverse String | Easy | Accepted | Swap from both ends | O(n) | O(1) |
+| 283 | Move Zeroes | Easy | Accepted | Write non-zeroes first | O(n) | O(1) |
+| 136 | Single Number | Easy | Accepted | XOR, pairs cancel | O(n) | O(1) |
+| 3530 | Maximum Profit from Valid Topological Order in DAG | Hard | Accepted | DP over subsets | O(n * 2^n) | O(2^n) |
 
 Each file in `solutions/` contains the problem name, approach, complexity, and the solution code.
 

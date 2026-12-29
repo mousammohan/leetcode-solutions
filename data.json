@@ -1,8 +1,8 @@
 {
   "owner": "mousammohan",
   "repo": "leetcode-solutions",
-  "updated": "2026-12-28",
-  "note": "All 14 listed Python solutions were Run-tested then Submitted and Accepted on LeetCode under username mousammohan (10 on 2026-12-27, 4 on 2026-12-28). Profile total 23 Solved (Easy 18, Medium 4, Hard 1) includes earlier solved problems beyond this repo.",
+  "updated": "2026-12-29",
+  "note": "All 19 listed Python solutions are Accepted on LeetCode under username mousammohan. Profile total 28 Solved (Easy 21, Medium 5, Hard 2) includes earlier solved problems beyond this repo.",
   "problems": [
     {
       "num": 1,
@@ -219,27 +219,103 @@
       "date": "2026-12-28",
       "status": "Accepted",
       "accepted_date": "2026-12-28"
+    },
+    {
+      "num": 53,
+      "name": "Maximum Subarray",
+      "diff": "Medium",
+      "topics": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "file": "solutions/maximum_subarray.py",
+      "slug": "maximum-subarray",
+      "time": "O(n)",
+      "date": "2026-12-29",
+      "status": "Accepted",
+      "accepted_date": "2026-12-29"
+    },
+    {
+      "num": 344,
+      "name": "Reverse String",
+      "diff": "Easy",
+      "topics": [
+        "Two Pointers",
+        "String"
+      ],
+      "file": "solutions/reverse_string.py",
+      "slug": "reverse-string",
+      "time": "O(n)",
+      "date": "2026-12-29",
+      "status": "Accepted",
+      "accepted_date": "2026-12-29"
+    },
+    {
+      "num": 283,
+      "name": "Move Zeroes",
+      "diff": "Easy",
+      "topics": [
+        "Array",
+        "Two Pointers"
+      ],
+      "file": "solutions/move_zeroes.py",
+      "slug": "move-zeroes",
+      "time": "O(n)",
+      "date": "2026-12-29",
+      "status": "Accepted",
+      "accepted_date": "2026-12-29"
+    },
+    {
+      "num": 136,
+      "name": "Single Number",
+      "diff": "Easy",
+      "topics": [
+        "Array",
+        "Bit Manipulation"
+      ],
+      "file": "solutions/single_number.py",
+      "slug": "single-number",
+      "time": "O(n)",
+      "date": "2026-12-29",
+      "status": "Accepted",
+      "accepted_date": "2026-12-29"
+    },
+    {
+      "num": 3530,
+      "name": "Maximum Profit from Valid Topological Order in DAG",
+      "diff": "Hard",
+      "topics": [
+        "Dynamic Programming",
+        "Graph",
+        "Topological Sort"
+      ],
+      "file": "solutions/maximum_profit_topological_order.py",
+      "slug": "maximum-profit-from-valid-topological-order-in-dag",
+      "time": "O(n * 2^n)",
+      "date": "2026-12-29",
+      "status": "Accepted",
+      "accepted_date": "2026-12-29"
     }
   ],
   "leetcode_username": "mousammohan",
   "profile_url": "https://leetcode.com/u/mousammohan/",
-  "verified": "2026-12-28",
+  "verified": "2026-12-29",
   "profile": {
-    "solved": 23,
+    "solved": 28,
     "total": 4156,
     "easy": {
-      "solved": 18,
+      "solved": 21,
       "total": 983
     },
     "medium": {
-      "solved": 4,
+      "solved": 5,
       "total": 2168
     },
     "hard": {
-      "solved": 1,
+      "solved": 2,
       "total": 1005
     },
-    "note": "Profile total 23 includes earlier solved problems beyond the 14 in this repo."
+    "note": "Profile total 28 includes earlier solved problems beyond the 19 in this repo."
   },
   "contest": {
     "name": "Weekly Contest 535",

@@ -23,6 +23,11 @@ from solutions.contains_duplicate import contains_duplicate
 from solutions.valid_anagram import is_anagram
 from solutions.two_sum_ii import two_sum as two_sum_ii
 from solutions.traffic_signal_color import traffic_signal
+from solutions.maximum_subarray import max_sub_array
+from solutions.reverse_string import reverse_string
+from solutions.move_zeroes import move_zeroes
+from solutions.single_number import single_number
+from solutions.maximum_profit_topological_order import max_profit as topo_max_profit
 
 
 def to_list(vals):
@@ -111,7 +116,13 @@ def run():
     assert traffic_signal(30) == "Orange"
     assert traffic_signal(60) == "Red"
     assert traffic_signal(91) == "Invalid"
-    print("All local tests passed (14 problems).")
+    assert max_sub_array([-2,1,-3,4,-1,2,1,-5,4]) == 6
+    assert max_sub_array([5,4,-1,7,8]) == 23
+    s = list("hello"); reverse_string(s); assert s == list("olleh")
+    nums = [0,1,0,3,12]; move_zeroes(nums); assert nums == [1,3,12,0,0]
+    assert single_number([4,1,2,1,2]) == 4
+    assert topo_max_profit(2, [[0,1]], [2,3]) == 8
+    print("All local tests passed (19 problems).")
 
 
 if __name__ == "__main__":
