@@ -1,8 +1,8 @@
 {
   "owner": "mousammohan",
   "repo": "leetcode-solutions",
-  "updated": "2026-12-29",
-  "note": "All 19 listed Python solutions are Accepted on LeetCode under username mousammohan. Profile total 28 Solved (Easy 21, Medium 5, Hard 2) includes earlier solved problems beyond this repo.",
+  "updated": "2026-12-30",
+  "note": "All 24 listed Python solutions are Accepted on LeetCode under username mousammohan. Profile total 33 Solved (Easy 24, Medium 7, Hard 2) includes earlier solved problems beyond this repo.",
   "problems": [
     {
       "num": 1,
@@ -295,27 +295,108 @@
       "date": "2026-12-29",
       "status": "Accepted",
       "accepted_date": "2026-12-29"
+    },
+    {
+      "num": 2053,
+      "name": "Kth Distinct String in an Array",
+      "diff": "Easy",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "file": "solutions/kth_distinct_string_in_an_array.py",
+      "slug": "kth-distinct-string-in-an-array",
+      "time": "O(n)",
+      "date": "2026-12-30",
+      "status": "Accepted",
+      "accepted_date": "2026-12-30"
+    },
+    {
+      "num": 238,
+      "name": "Product of Array Except Self",
+      "diff": "Medium",
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "file": "solutions/product_of_array_except_self.py",
+      "slug": "product-of-array-except-self",
+      "time": "O(n)",
+      "date": "2026-12-30",
+      "status": "Accepted",
+      "accepted_date": "2026-12-30"
+    },
+    {
+      "num": 70,
+      "name": "Climbing Stairs",
+      "diff": "Easy",
+      "topics": [
+        "Math",
+        "Dynamic Programming",
+        "Memoization"
+      ],
+      "file": "solutions/climbing_stairs.py",
+      "slug": "climbing-stairs",
+      "time": "O(n)",
+      "date": "2026-12-30",
+      "status": "Accepted",
+      "accepted_date": "2026-12-30"
+    },
+    {
+      "num": 49,
+      "name": "Group Anagrams",
+      "diff": "Medium",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "file": "solutions/group_anagrams.py",
+      "slug": "group-anagrams",
+      "time": "O(n * m log m)",
+      "date": "2026-12-30",
+      "status": "Accepted",
+      "accepted_date": "2026-12-30"
+    },
+    {
+      "num": 383,
+      "name": "Ransom Note",
+      "diff": "Easy",
+      "topics": [
+        "Hash Table",
+        "String",
+        "Counting"
+      ],
+      "file": "solutions/ransom_note.py",
+      "slug": "ransom-note",
+      "time": "O(n + m)",
+      "date": "2026-12-30",
+      "status": "Accepted",
+      "accepted_date": "2026-12-30"
     }
   ],
   "leetcode_username": "mousammohan",
   "profile_url": "https://leetcode.com/u/mousammohan/",
-  "verified": "2026-12-29",
+  "verified": "2026-12-30",
   "profile": {
-    "solved": 28,
+    "solved": 33,
     "total": 4156,
     "easy": {
-      "solved": 21,
+      "solved": 24,
       "total": 983
     },
     "medium": {
-      "solved": 5,
+      "solved": 7,
       "total": 2168
     },
     "hard": {
       "solved": 2,
       "total": 1005
     },
-    "note": "Profile total 28 includes earlier solved problems beyond the 19 in this repo."
+    "note": "Profile total 33 includes earlier solved problems beyond the 24 in this repo."
   },
   "contest": {
     "name": "Weekly Contest 535",

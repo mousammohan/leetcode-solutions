@@ -4,9 +4,9 @@ Python solutions by **mousammohan** on LeetCode: https://leetcode.com/u/mousammo
 
 **Dashboard:** https://mousammohan.github.io/leetcode-solutions/
 
-> All 19 solutions listed below are **Accepted** on LeetCode.
+> All 24 solutions listed below are **Accepted** on LeetCode.
 >
-> LeetCode profile total: **28 Solved** — Easy **21**, Medium **5**, Hard **2**. The profile total 28 includes earlier solved problems beyond the 19 in this repo.
+> LeetCode profile total: **33 Solved** — Easy **24**, Medium **7**, Hard **2**. The profile total 33 includes earlier solved problems beyond the 24 in this repo.
 
 ## How I solve
 
@@ -37,6 +37,12 @@ Python solutions by **mousammohan** on LeetCode: https://leetcode.com/u/mousammo
 | 283 | Move Zeroes | Easy | Accepted | Write non-zeroes first | O(n) | O(1) |
 | 136 | Single Number | Easy | Accepted | XOR, pairs cancel | O(n) | O(1) |
 | 3530 | Maximum Profit from Valid Topological Order in DAG | Hard | Accepted | DP over subsets | O(n * 2^n) | O(2^n) |
+
+| 2053 | Kth Distinct String in an Array | Easy | Accepted | Frequency count, keep unique words | O(n) | O(n) |
+| 238 | Product of Array Except Self | Medium | Accepted | Prefix then suffix products | O(n) | O(1) |
+| 70 | Climbing Stairs | Easy | Accepted | Keep last two counts | O(n) | O(1) |
+| 49 | Group Anagrams | Medium | Accepted | Group by sorted letters | O(n * m log m) | O(n * m) |
+| 383 | Ransom Note | Easy | Accepted | Compare letter counts | O(n + m) | O(1) |
 
 Each file in `solutions/` contains the problem name, approach, complexity, and the solution code.
 

@@ -28,6 +28,11 @@ from solutions.reverse_string import reverse_string
 from solutions.move_zeroes import move_zeroes
 from solutions.single_number import single_number
 from solutions.maximum_profit_topological_order import max_profit as topo_max_profit
+from solutions.kth_distinct_string_in_an_array import Solution as KthDistinct
+from solutions.product_of_array_except_self import Solution as ProductExcept
+from solutions.climbing_stairs import Solution as ClimbingStairs
+from solutions.group_anagrams import Solution as GroupAnagrams
+from solutions.ransom_note import Solution as RansomNote
 
 
 def to_list(vals):
@@ -122,7 +127,16 @@ def run():
     nums = [0,1,0,3,12]; move_zeroes(nums); assert nums == [1,3,12,0,0]
     assert single_number([4,1,2,1,2]) == 4
     assert topo_max_profit(2, [[0,1]], [2,3]) == 8
-    print("All local tests passed (19 problems).")
+    assert KthDistinct().kthDistinct(["d","b","c","b","c","a"], 2) == "a"
+    assert KthDistinct().kthDistinct(["aaa","aa","a"], 1) == "aaa"
+    assert ProductExcept().productExceptSelf([1,2,3,4]) == [24,12,8,6]
+    assert ProductExcept().productExceptSelf([-1,1,0,-3,3]) == [0,0,9,0,0]
+    assert ClimbingStairs().climbStairs(2) == 2
+    assert ClimbingStairs().climbStairs(3) == 3
+    assert sorted(map(sorted, GroupAnagrams().groupAnagrams(["eat","tea","tan","ate","nat","bat"]))) == sorted(map(sorted, [["bat"],["nat","tan"],["ate","eat","tea"]]))
+    assert RansomNote().canConstruct("aa", "aab") is True
+    assert RansomNote().canConstruct("aa", "ab") is False
+    print("All local tests passed (24 problems).")
 
 
 if __name__ == "__main__":
