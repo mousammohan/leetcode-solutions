@@ -33,6 +33,11 @@ from solutions.product_of_array_except_self import Solution as ProductExcept
 from solutions.climbing_stairs import Solution as ClimbingStairs
 from solutions.group_anagrams import Solution as GroupAnagrams
 from solutions.ransom_note import Solution as RansomNote
+from solutions.find_center_of_star_graph import Solution as StarGraph
+from solutions.merge_sorted_array import Solution as MergeSorted
+from solutions.container_with_most_water import Solution as MostWater
+from solutions.three_sum import Solution as ThreeSum
+from solutions.longest_common_prefix import Solution as CommonPrefix
 
 
 def to_list(vals):
@@ -136,7 +141,17 @@ def run():
     assert sorted(map(sorted, GroupAnagrams().groupAnagrams(["eat","tea","tan","ate","nat","bat"]))) == sorted(map(sorted, [["bat"],["nat","tan"],["ate","eat","tea"]]))
     assert RansomNote().canConstruct("aa", "aab") is True
     assert RansomNote().canConstruct("aa", "ab") is False
-    print("All local tests passed (24 problems).")
+    assert StarGraph().findCenter([[1,2],[2,3],[4,2]]) == 2
+    assert StarGraph().findCenter([[1,2],[5,1],[1,3],[1,4]]) == 1
+    a = [1,2,3,0,0,0]; MergeSorted().merge(a, 3, [2,5,6], 3); assert a == [1,2,2,3,5,6]
+    a = [1]; MergeSorted().merge(a, 1, [], 0); assert a == [1]
+    assert MostWater().maxArea([1,8,6,2,5,4,8,3,7]) == 49
+    assert MostWater().maxArea([1,1]) == 1
+    assert sorted(ThreeSum().threeSum([-1,0,1,2,-1,-4])) == [[-1,-1,2],[-1,0,1]]
+    assert ThreeSum().threeSum([0,1,1]) == []
+    assert CommonPrefix().longestCommonPrefix(["flower","flow","flight"]) == "fl"
+    assert CommonPrefix().longestCommonPrefix(["dog","racecar","car"]) == ""
+    print("All local tests passed (29 problems).")
 
 
 if __name__ == "__main__":

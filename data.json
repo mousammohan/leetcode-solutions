@@ -1,8 +1,8 @@
 {
   "owner": "mousammohan",
   "repo": "leetcode-solutions",
-  "updated": "2026-12-30",
-  "note": "All 24 listed Python solutions are Accepted on LeetCode under username mousammohan. Profile total 33 Solved (Easy 24, Medium 7, Hard 2) includes earlier solved problems beyond this repo.",
+  "updated": "2026-12-31",
+  "note": "All 29 listed Python solutions are Accepted on LeetCode under username mousammohan. Profile total 38 Solved (Easy 27, Medium 9, Hard 2) includes earlier solved problems beyond this repo.",
   "problems": [
     {
       "num": 1,
@@ -376,27 +376,104 @@
       "date": "2026-12-30",
       "status": "Accepted",
       "accepted_date": "2026-12-30"
+    },
+    {
+      "num": 1791,
+      "name": "Find Center of Star Graph",
+      "diff": "Easy",
+      "topics": [
+        "Graph"
+      ],
+      "file": "solutions/find_center_of_star_graph.py",
+      "slug": "find-center-of-star-graph",
+      "time": "O(1)",
+      "date": "2026-12-31",
+      "status": "Accepted",
+      "accepted_date": "2026-12-31"
+    },
+    {
+      "num": 88,
+      "name": "Merge Sorted Array",
+      "diff": "Easy",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "file": "solutions/merge_sorted_array.py",
+      "slug": "merge-sorted-array",
+      "time": "O((m+n) log(m+n))",
+      "date": "2026-12-31",
+      "status": "Accepted",
+      "accepted_date": "2026-12-31"
+    },
+    {
+      "num": 11,
+      "name": "Container With Most Water",
+      "diff": "Medium",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Greedy"
+      ],
+      "file": "solutions/container_with_most_water.py",
+      "slug": "container-with-most-water",
+      "time": "O(n)",
+      "date": "2026-12-31",
+      "status": "Accepted",
+      "accepted_date": "2026-12-31"
+    },
+    {
+      "num": 15,
+      "name": "3Sum",
+      "diff": "Medium",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "file": "solutions/three_sum.py",
+      "slug": "3sum",
+      "time": "O(n^2)",
+      "date": "2026-12-31",
+      "status": "Accepted",
+      "accepted_date": "2026-12-31"
+    },
+    {
+      "num": 14,
+      "name": "Longest Common Prefix",
+      "diff": "Easy",
+      "topics": [
+        "String",
+        "Trie"
+      ],
+      "file": "solutions/longest_common_prefix.py",
+      "slug": "longest-common-prefix",
+      "time": "O(n*m)",
+      "date": "2026-12-31",
+      "status": "Accepted",
+      "accepted_date": "2026-12-31"
     }
   ],
   "leetcode_username": "mousammohan",
   "profile_url": "https://leetcode.com/u/mousammohan/",
-  "verified": "2026-12-30",
+  "verified": "2026-12-31",
   "profile": {
-    "solved": 33,
+    "solved": 38,
     "total": 4156,
     "easy": {
-      "solved": 24,
+      "solved": 27,
       "total": 983
     },
     "medium": {
-      "solved": 7,
+      "solved": 9,
       "total": 2168
     },
     "hard": {
       "solved": 2,
       "total": 1005
     },
-    "note": "Profile total 33 includes earlier solved problems beyond the 24 in this repo."
+    "note": "Profile total 38 includes earlier solved problems beyond the 29 in this repo."
   },
   "contest": {
     "name": "Weekly Contest 535",
