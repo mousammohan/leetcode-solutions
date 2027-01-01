@@ -4,9 +4,9 @@ Python solutions by **mousammohan** on LeetCode: https://leetcode.com/u/mousammo
 
 **Dashboard:** https://mousammohan.github.io/leetcode-solutions/
 
-> All 29 solutions listed below are **Accepted** on LeetCode.
+> All 34 solutions listed below are **Accepted** on LeetCode.
 >
-> LeetCode profile total: **38 Solved** — Easy **27**, Medium **9**, Hard **2**. The profile total 38 includes earlier solved problems beyond the 29 in this repo.
+> LeetCode profile total: **43 Solved** — Easy **30**, Medium **11**, Hard **2**. The profile total 43 includes earlier solved problems beyond the 34 in this repo.
 
 ## How I solve
 
@@ -49,6 +49,12 @@ Python solutions by **mousammohan** on LeetCode: https://leetcode.com/u/mousammo
 | 11 | Container With Most Water | Medium | Accepted | Two pointers, move shorter side | O(n) | O(1) |
 | 15 | 3Sum | Medium | Accepted | Sort + two pointers, skip duplicates | O(n^2) | O(1) |
 | 14 | Longest Common Prefix | Easy | Accepted | Shrink first word until it fits all | O(n*m) | O(1) |
+
+| 278 | First Bad Version | Easy | Accepted | Binary search first bad | O(log n) | O(1) |
+| 34 | Find First and Last Position of Element in Sorted Array | Medium | Accepted | Bisect both sides | O(log n) | O(1) |
+| 2089 | Find Target Indices After Sorting Array | Easy | Accepted | Sort, collect indices | O(n log n) | O(n) |
+| 3 | Longest Substring Without Repeating Characters | Medium | Accepted | Sliding window set | O(n) | O(n) |
+| 13 | Roman to Integer | Easy | Accepted | Subtract smaller before bigger | O(n) | O(1) |
 
 Each file in `solutions/` contains the problem name, approach, complexity, and the solution code.
 

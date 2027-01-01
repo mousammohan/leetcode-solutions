@@ -1,8 +1,8 @@
 {
   "owner": "mousammohan",
   "repo": "leetcode-solutions",
-  "updated": "2026-12-31",
-  "note": "All 29 listed Python solutions are Accepted on LeetCode under username mousammohan. Profile total 38 Solved (Easy 27, Medium 9, Hard 2) includes earlier solved problems beyond this repo.",
+  "updated": "2027-01-01",
+  "note": "All 34 listed Python solutions are Accepted on LeetCode under username mousammohan. Profile total 43 Solved (Easy 30, Medium 11, Hard 2) includes earlier solved problems beyond this repo.",
   "problems": [
     {
       "num": 1,
@@ -453,27 +453,104 @@
       "date": "2026-12-31",
       "status": "Accepted",
       "accepted_date": "2026-12-31"
+    },
+    {
+      "num": 278,
+      "name": "First Bad Version",
+      "diff": "Easy",
+      "topics": [
+        "Binary Search",
+        "Interactive"
+      ],
+      "file": "solutions/first_bad_version.py",
+      "slug": "first-bad-version",
+      "time": "O(log n)",
+      "date": "2027-01-01",
+      "status": "Accepted",
+      "accepted_date": "2027-01-01"
+    },
+    {
+      "num": 34,
+      "name": "Find First and Last Position of Element in Sorted Array",
+      "diff": "Medium",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "file": "solutions/find_first_and_last_position.py",
+      "slug": "find-first-and-last-position-of-element-in-sorted-array",
+      "time": "O(log n)",
+      "date": "2027-01-01",
+      "status": "Accepted",
+      "accepted_date": "2027-01-01"
+    },
+    {
+      "num": 2089,
+      "name": "Find Target Indices After Sorting Array",
+      "diff": "Easy",
+      "topics": [
+        "Array",
+        "Sorting"
+      ],
+      "file": "solutions/find_target_indices.py",
+      "slug": "find-target-indices-after-sorting-array",
+      "time": "O(n log n)",
+      "date": "2027-01-01",
+      "status": "Accepted",
+      "accepted_date": "2027-01-01"
+    },
+    {
+      "num": 3,
+      "name": "Longest Substring Without Repeating Characters",
+      "diff": "Medium",
+      "topics": [
+        "String",
+        "Sliding Window",
+        "Hash Table"
+      ],
+      "file": "solutions/longest_substring_without_repeating.py",
+      "slug": "longest-substring-without-repeating-characters",
+      "time": "O(n)",
+      "date": "2027-01-01",
+      "status": "Accepted",
+      "accepted_date": "2027-01-01"
+    },
+    {
+      "num": 13,
+      "name": "Roman to Integer",
+      "diff": "Easy",
+      "topics": [
+        "String",
+        "Math",
+        "Hash Table"
+      ],
+      "file": "solutions/roman_to_integer.py",
+      "slug": "roman-to-integer",
+      "time": "O(n)",
+      "date": "2027-01-01",
+      "status": "Accepted",
+      "accepted_date": "2027-01-01"
     }
   ],
   "leetcode_username": "mousammohan",
   "profile_url": "https://leetcode.com/u/mousammohan/",
-  "verified": "2026-12-31",
+  "verified": "2027-01-01",
   "profile": {
-    "solved": 38,
+    "solved": 43,
     "total": 4156,
     "easy": {
-      "solved": 27,
+      "solved": 30,
       "total": 983
     },
     "medium": {
-      "solved": 9,
+      "solved": 11,
       "total": 2168
     },
     "hard": {
       "solved": 2,
       "total": 1005
     },
-    "note": "Profile total 38 includes earlier solved problems beyond the 29 in this repo."
+    "note": "Profile total 43 includes earlier solved problems beyond the 34 in this repo."
   },
   "contest": {
     "name": "Weekly Contest 535",

@@ -38,6 +38,11 @@ from solutions.merge_sorted_array import Solution as MergeSorted
 from solutions.container_with_most_water import Solution as MostWater
 from solutions.three_sum import Solution as ThreeSum
 from solutions.longest_common_prefix import Solution as CommonPrefix
+from solutions.find_first_and_last_position import Solution as SearchRange
+from solutions.find_target_indices import Solution as TargetIndices
+from solutions.longest_substring_without_repeating import Solution as LongestSubstring
+from solutions.roman_to_integer import Solution as RomanToInt
+import solutions.first_bad_version as fbv_module
 
 
 def to_list(vals):
@@ -151,7 +156,22 @@ def run():
     assert ThreeSum().threeSum([0,1,1]) == []
     assert CommonPrefix().longestCommonPrefix(["flower","flow","flight"]) == "fl"
     assert CommonPrefix().longestCommonPrefix(["dog","racecar","car"]) == ""
-    print("All local tests passed (29 problems).")
+    fbv_module.isBadVersion = lambda v: v >= 4
+    assert fbv_module.Solution().firstBadVersion(5) == 4
+    fbv_module.isBadVersion = lambda v: v >= 1
+    assert fbv_module.Solution().firstBadVersion(1) == 1
+    assert SearchRange().searchRange([5,7,7,8,8,10], 8) == [3,4]
+    assert SearchRange().searchRange([5,7,7,8,8,10], 6) == [-1,-1]
+    assert SearchRange().searchRange([], 0) == [-1,-1]
+    assert TargetIndices().targetIndices([1,2,5,2,3], 2) == [1,2]
+    assert TargetIndices().targetIndices([1,2,5,2,3], 4) == []
+    assert LongestSubstring().lengthOfLongestSubstring("abcabcbb") == 3
+    assert LongestSubstring().lengthOfLongestSubstring("bbbbb") == 1
+    assert LongestSubstring().lengthOfLongestSubstring("pwwkew") == 3
+    assert RomanToInt().romanToInt("III") == 3
+    assert RomanToInt().romanToInt("LVIII") == 58
+    assert RomanToInt().romanToInt("MCMXCIV") == 1994
+    print("All local tests passed (34 problems).")
 
 
 if __name__ == "__main__":
