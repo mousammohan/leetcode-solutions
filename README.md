@@ -4,9 +4,9 @@ Python solutions by **mousammohan** on LeetCode: https://leetcode.com/u/mousammo
 
 **Dashboard:** https://mousammohan.github.io/leetcode-solutions/
 
-> All 34 solutions listed below are **Accepted** on LeetCode.
+> All 39 solutions listed below are **Accepted** on LeetCode.
 >
-> LeetCode profile total: **43 Solved** — Easy **30**, Medium **11**, Hard **2**. The profile total 43 includes earlier solved problems beyond the 34 in this repo.
+> LeetCode profile total: **48 Solved** — Easy **33**, Medium **13**, Hard **2**. The profile total 48 includes earlier solved problems beyond the 39 in this repo.
 
 ## How I solve
 
@@ -55,6 +55,12 @@ Python solutions by **mousammohan** on LeetCode: https://leetcode.com/u/mousammo
 | 2089 | Find Target Indices After Sorting Array | Easy | Accepted | Sort, collect indices | O(n log n) | O(n) |
 | 3 | Longest Substring Without Repeating Characters | Medium | Accepted | Sliding window set | O(n) | O(n) |
 | 13 | Roman to Integer | Easy | Accepted | Subtract smaller before bigger | O(n) | O(1) |
+
+| 1796 | Second Largest Digit in a String | Easy | Accepted | Distinct digits, second largest | O(n) | O(1) |
+| 1365 | How Many Numbers Are Smaller Than the Current Number | Easy | Accepted | Count smaller values | O(n^2) | O(n) |
+| 1710 | Maximum Units on a Truck | Easy | Accepted | Greedy by units per box | O(n log n) | O(1) |
+| 1828 | Queries on Number of Points Inside a Circle | Medium | Accepted | Squared distance check | O(p*q) | O(q) |
+| 1894 | Find the Student that Will Replace the Chalk | Medium | Accepted | Modulo full rounds, then walk | O(n) | O(1) |
 
 Each file in `solutions/` contains the problem name, approach, complexity, and the solution code.
 

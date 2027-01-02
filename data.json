@@ -1,8 +1,8 @@
 {
   "owner": "mousammohan",
   "repo": "leetcode-solutions",
-  "updated": "2027-01-01",
-  "note": "All 34 listed Python solutions are Accepted on LeetCode under username mousammohan. Profile total 43 Solved (Easy 30, Medium 11, Hard 2) includes earlier solved problems beyond this repo.",
+  "updated": "2027-01-02",
+  "note": "All 39 listed Python solutions are Accepted on LeetCode under username mousammohan. Profile total 48 Solved (Easy 33, Medium 13, Hard 2) includes earlier solved problems beyond this repo.",
   "problems": [
     {
       "num": 1,
@@ -530,27 +530,107 @@
       "date": "2027-01-01",
       "status": "Accepted",
       "accepted_date": "2027-01-01"
+    },
+    {
+      "num": 1796,
+      "name": "Second Largest Digit in a String",
+      "diff": "Easy",
+      "topics": [
+        "String",
+        "Hash Table"
+      ],
+      "file": "solutions/second_largest_digit_in_a_string.py",
+      "slug": "second-largest-digit-in-a-string",
+      "time": "O(n)",
+      "date": "2027-01-02",
+      "status": "Accepted",
+      "accepted_date": "2027-01-02"
+    },
+    {
+      "num": 1365,
+      "name": "How Many Numbers Are Smaller Than the Current Number",
+      "diff": "Easy",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "Counting Sort"
+      ],
+      "file": "solutions/how_many_numbers_are_smaller_than_the_current_number.py",
+      "slug": "how-many-numbers-are-smaller-than-the-current-number",
+      "time": "O(n^2)",
+      "date": "2027-01-02",
+      "status": "Accepted",
+      "accepted_date": "2027-01-02"
+    },
+    {
+      "num": 1710,
+      "name": "Maximum Units on a Truck",
+      "diff": "Easy",
+      "topics": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ],
+      "file": "solutions/maximum_units_on_a_truck.py",
+      "slug": "maximum-units-on-a-truck",
+      "time": "O(n log n)",
+      "date": "2027-01-02",
+      "status": "Accepted",
+      "accepted_date": "2027-01-02"
+    },
+    {
+      "num": 1828,
+      "name": "Queries on Number of Points Inside a Circle",
+      "diff": "Medium",
+      "topics": [
+        "Array",
+        "Math",
+        "Geometry"
+      ],
+      "file": "solutions/queries_on_number_of_points_inside_a_circle.py",
+      "slug": "queries-on-number-of-points-inside-a-circle",
+      "time": "O(p*q)",
+      "date": "2027-01-02",
+      "status": "Accepted",
+      "accepted_date": "2027-01-02"
+    },
+    {
+      "num": 1894,
+      "name": "Find the Student that Will Replace the Chalk",
+      "diff": "Medium",
+      "topics": [
+        "Array",
+        "Prefix Sum",
+        "Simulation"
+      ],
+      "file": "solutions/find_the_student_that_will_replace_the_chalk.py",
+      "slug": "find-the-student-that-will-replace-the-chalk",
+      "time": "O(n)",
+      "date": "2027-01-02",
+      "status": "Accepted",
+      "accepted_date": "2027-01-02"
     }
   ],
   "leetcode_username": "mousammohan",
   "profile_url": "https://leetcode.com/u/mousammohan/",
-  "verified": "2027-01-01",
+  "verified": "2027-01-02",
   "profile": {
-    "solved": 43,
+    "solved": 48,
     "total": 4156,
     "easy": {
-      "solved": 30,
+      "solved": 33,
       "total": 983
     },
     "medium": {
-      "solved": 11,
+      "solved": 13,
       "total": 2168
     },
     "hard": {
       "solved": 2,
       "total": 1005
     },
-    "note": "Profile total 43 includes earlier solved problems beyond the 34 in this repo."
+    "note": "Profile total 48 includes earlier solved problems beyond the 39 in this repo."
   },
   "contest": {
     "name": "Weekly Contest 535",

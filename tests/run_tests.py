@@ -43,6 +43,11 @@ from solutions.find_target_indices import Solution as TargetIndices
 from solutions.longest_substring_without_repeating import Solution as LongestSubstring
 from solutions.roman_to_integer import Solution as RomanToInt
 import solutions.first_bad_version as fbv_module
+from solutions.second_largest_digit_in_a_string import Solution as SecondLargestDigit
+from solutions.how_many_numbers_are_smaller_than_the_current_number import Solution as SmallerNumbers
+from solutions.maximum_units_on_a_truck import Solution as MaximumUnits
+from solutions.queries_on_number_of_points_inside_a_circle import Solution as CountPoints
+from solutions.find_the_student_that_will_replace_the_chalk import Solution as ChalkReplacer
 
 
 def to_list(vals):
@@ -171,7 +176,16 @@ def run():
     assert RomanToInt().romanToInt("III") == 3
     assert RomanToInt().romanToInt("LVIII") == 58
     assert RomanToInt().romanToInt("MCMXCIV") == 1994
-    print("All local tests passed (34 problems).")
+    assert SecondLargestDigit().secondHighest("dfa12321afd") == 2
+    assert SecondLargestDigit().secondHighest("abc1111") == -1
+    assert SmallerNumbers().smallerNumbersThanCurrent([8,1,2,2,3]) == [4,0,1,1,3]
+    assert SmallerNumbers().smallerNumbersThanCurrent([7,7,7,7]) == [0,0,0,0]
+    assert MaximumUnits().maximumUnits([[1,3],[2,2],[3,1]], 4) == 8
+    assert MaximumUnits().maximumUnits([[5,10],[2,5],[4,7],[3,9]], 10) == 91
+    assert CountPoints().countPoints([[1,3],[3,3],[5,3],[2,2]], [[2,3,1],[4,3,1],[1,1,2]]) == [3,2,2]
+    assert ChalkReplacer().chalkReplacer([5,1,5], 22) == 0
+    assert ChalkReplacer().chalkReplacer([3,4,1,2], 25) == 1
+    print("All local tests passed (39 problems).")
 
 
 if __name__ == "__main__":
